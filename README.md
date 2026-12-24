@@ -270,6 +270,14 @@ See `docs/design-engineering-toolchain.md` for the boundary between deterministi
 receipts, exploratory browser control, performance diagnosis, references, and
 image-generated candidates.
 
+## Credits
+
+The audience modes were calibrated against other design skills. Structural fingerprints and design DNA kept with the
+product follow [Hallmark](https://github.com/Nutlope/hallmark); the independent style dials follow
+[Taste Skill](https://github.com/Leonxlnx/taste-skill). DES left out their theme rotation and their single marketing look. The
+[calibration record](evaluations/des-mode-calibration-2026-07.md) has the comparison. The ideas are theirs; the modes, tokens and
+code here are DES's own.
+
 ## Questions it's reasonable to ask back
 
 - Which framework / component library are you targeting?
