@@ -160,21 +160,6 @@ function renderBuildCoordinates() {
   });
 }
 
-function setupNavigation() {
-  const button = document.querySelector(".nav-toggle");
-  const navigation = document.querySelector(".site-navigation");
-  if (!button || !navigation) return;
-  button.addEventListener("click", () => {
-    const open = button.getAttribute("aria-expanded") !== "true";
-    button.setAttribute("aria-expanded", String(open));
-    navigation.dataset.open = String(open);
-  });
-  navigation.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
-    button.setAttribute("aria-expanded", "false");
-    navigation.dataset.open = "false";
-  }));
-}
-
 async function copyText(text) {
   if (navigator.clipboard?.writeText && window.isSecureContext) {
     await navigator.clipboard.writeText(text);
@@ -294,7 +279,6 @@ function setupProfileBuilder() {
 
 loadSiteData().then(() => {
   renderBuildCoordinates();
-  setupNavigation();
   setupModes();
   setupCopyButtons();
   setupProfileBuilder();
