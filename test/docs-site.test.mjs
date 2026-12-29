@@ -7,6 +7,7 @@ import { resolveDesignProfile } from "../scripts/des-profile.mjs";
 
 const repoRoot = resolve(import.meta.dirname, "..");
 const siteRoot = resolve(repoRoot, "website/site");
+const { version } = JSON.parse(readFileSync(resolve(repoRoot, "package.json"), "utf8"));
 const pages = [
   "index.html",
   "start/index.html",
@@ -25,7 +26,8 @@ test("docs site ships six audience-oriented routes with one main landmark each",
     const html = readFileSync(resolve(siteRoot, page), "utf8");
     assert.match(html, /<html lang="en"/);
     assert.equal((html.match(/<main(?:\s|>)/g) || []).length, 1, page);
-    assert.match(html, /class="site-navigation"/);
+    assert.match(html, /<nav class="lf-nav" aria-label="Primary">/);
+    assert.equal(html.match(/<span class="lf-ver">v([^<]+)<\/span>/)?.[1], version, `${page}: header version`);
     assert.match(html, /href="[^\"]*start\//);
     assert.match(html, /href="[^\"]*modes\//);
     assert.match(html, /href="[^\"]*profile\//);
@@ -104,6 +106,7 @@ test("rendered proof coordinates and nested-path recovery are build-derived", ()
   assert.equal(data.testCount, 41);
   const notFound = text("website/site/404.html");
   assert.match(notFound, /href="https:\/\/lavallee\.github\.io\/des\/"/);
+  assert.match(notFound, /<base href="https:\/\/lavallee\.github\.io\/des\/">/);
   assert.doesNotMatch(notFound, /(?:href|src)="\.\//);
 });
 

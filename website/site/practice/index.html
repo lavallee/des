@@ -1,37 +1,54 @@
 <!doctype html>
-<html lang="en" data-surface-mode="operator">
+<html lang="en" data-lf="page" data-surface-mode="operator">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Use the DES workflow to orient, implement, inspect, audit, and promote agent-assisted design work.">
-  <meta name="theme-color" content="#f4f0e7">
+  <meta name="theme-color" content="#0f2a4a">
   <title>The DES practice</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-size='30' font-weight='700' fill='white'%3ED%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../lib/artoo-kit/tokens.css"><link rel="stylesheet" href="../lib/artoo-kit/base.css"><link rel="stylesheet" href="../site.css">
   <script src="../app.js" defer></script>
+<!-- lf:head -->
+<link rel="icon" type="image/svg+xml" href="../lf/favicon.svg">
+<meta property="og:image" content="https://lavallee.github.io/des/lf/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lavallee.github.io/des/lf/card.png">
+<link rel="stylesheet" href="../lf/lyra-shell.css">
+<script src="../lf/lyra-shell.js"></script>
+<!-- /lf:head -->
 </head>
 <body data-base="../" data-page="practice">
   <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header">
-    <a class="site-brand" href="../" aria-label="DES home"><span>D</span> DES</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span><span aria-hidden="true">↘</span></button>
-    <nav class="site-navigation" id="site-navigation" aria-label="Primary">
-      <a href="../start/">Start</a><a href="../modes/">Modes</a><a href="../profile/">Profile builder</a><a href="../practice/" aria-current="page">Practice</a><a href="../examples/">Examples</a><a class="nav-github" href="https://github.com/lavallee/des">GitHub <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
+<!-- lf:header -->
+<header class="lf-bar">
+  <div class="lf-wrap">
+   <nav class="lf-nav" aria-label="Primary">
+    <div class="lf-id"><a class="lf-brand" href="../index.html"><img src="../lf/mark.svg" alt="" width="25" height="34"><span class="lf-name">des</span></a> <span class="lf-ver">v0.5.0</span></div>
+    <div class="lf-links">
+      <a href="../start/index.html">Quickstart</a>
+      <a href="../profile/index.html">Demo</a>
+      <a href="../practice/index.html" aria-current="page">Guide</a>
+      <a href="https://github.com/lavallee/des">GitHub</a>
+    </div>
+    <button type="button" class="lf-theme" aria-label="Switch between light and dark">Dark</button>
+   </nav>
+  </div>
+</header>
+<!-- /lf:header -->
 
   <main class="doc-main" id="content">
     <header class="doc-hero">
-      <div class="doc-hero-aside"><p class="doc-label">Practice<br>Build · audit · redesign · study</p></div>
+      <nav class="page-nav" aria-label="DES guide"><a href="../start/">Start</a><a href="../modes/">Modes</a><a href="../profile/">Profile builder</a><a href="../practice/" aria-current="page">Practice</a><a href="../examples/">Examples</a></nav>
       <div class="doc-hero-copy">
-        <p class="page-kicker">A falsifiable working loop</p>
         <h1>Design is a claim you can inspect.</h1>
         <p class="doc-dek">DES keeps orientation, implementation, evidence, and promotion distinct so a polished screenshot cannot impersonate product effectiveness.</p>
       </div>
     </header>
 
     <section class="doc-section" aria-labelledby="loop-title">
-      <header><p class="doc-label">01<br>The loop</p></header>
+      <header><p class="doc-label">The loop</p></header>
       <div class="doc-content">
         <h2 id="loop-title">Six gates from brief to promotion.</h2>
         <ol class="doc-steps">
@@ -46,7 +63,7 @@
     </section>
 
     <section class="doc-section" aria-labelledby="verbs-title">
-      <header><p class="doc-label">02<br>Choose the verb</p></header>
+      <header><p class="doc-label">Choose the verb</p></header>
       <div class="doc-content">
         <h2 id="verbs-title">Not every request is a greenfield build.</h2>
         <div class="doc-grid">
@@ -59,7 +76,7 @@
     </section>
 
     <section class="doc-section" aria-labelledby="tiers-title">
-      <header><p class="doc-label">03<br>Model tiers</p></header>
+      <header><p class="doc-label">Model tiers</p></header>
       <div class="doc-content">
         <h2 id="tiers-title">Tune scaffolding, not taste.</h2>
         <div class="doc-table-wrap">
@@ -77,7 +94,7 @@
     </section>
 
     <section class="doc-section" aria-labelledby="receipt-title">
-      <header><p class="doc-label">04<br>Receipt</p></header>
+      <header><p class="doc-label">Receipt</p></header>
       <div class="doc-content">
         <h2 id="receipt-title">What a browser receipt can establish.</h2>
         <div class="doc-grid">
@@ -100,7 +117,7 @@
     </section>
 
     <section class="doc-section" aria-labelledby="adoption-title">
-      <header><p class="doc-label">05<br>Adopt</p></header>
+      <header><p class="doc-label">Adopt</p></header>
       <div class="doc-content">
         <h2 id="adoption-title">Use your product, not ours.</h2>
         <p class="lede">Keep the semantic contract and replace the references with your own strongest production surfaces.</p>
@@ -115,11 +132,23 @@
     </section>
   </main>
 
-  <footer class="site-footer shell">
-    <div><a class="site-brand footer-brand" href="../"><span>D</span> DES</a><p>A working loop that keeps taste, evidence, and authority legible.</p></div>
-    <div><p class="footer-label">Next</p><a href="../examples/">Examples</a><a href="../profile/">Profile builder</a><a href="../start/">Install</a></div>
-    <div><p class="footer-label">Source</p><a href="https://github.com/lavallee/des/blob/main/PRACTICE.md">Practice</a><a href="https://github.com/lavallee/des/blob/main/RUBRIC.md">Rubric</a><a href="https://github.com/lavallee/des/blob/main/LICENSE">MIT license</a></div>
-    <p class="footer-colophon">The browser audit is deterministic where the browser exposes a reliable signal. Seeing and promotion remain explicit human or independent-review obligations.</p>
-  </footer>
+<!-- lf:footer -->
+<footer class="lf-foot">
+ <div class="lf-wrap">
+  <div class="lf-foot-top">
+   <a class="lf-brand lf-id" href="https://lyra-forge.com/open-source/"><img src="../lf/mark.svg" alt="" width="25" height="34"><span class="lf-name">Lyra Forge open source</span></a>
+   <div class="lf-project"><a href="../modes/index.html">Modes</a><a href="../examples/index.html">Examples</a><a href="https://github.com/lavallee/des">Source</a><a href="https://github.com/lavallee/des/blob/main/LICENSE">MIT license</a></div>
+  </div>
+  <nav class="lf-family" aria-label="Lyra Forge open-source tools">
+   <div><h2>Collaborate</h2><ul><li><a href="https://lavallee.github.io/toucan/">toucan</a></li><li><a href="https://lavallee.github.io/leyline/">leyline</a></li><li><a href="https://lavallee.github.io/artoo/">artoo</a></li><li><a href="https://lavallee.github.io/vizier/">vizier</a></li><li><a href="https://lavallee.github.io/des/" aria-current="page">des</a></li></ul></div>
+   <div><h2>Research &amp; data</h2><ul><li><a href="https://lavallee.github.io/flip/">flip</a></li><li><a href="https://lavallee.github.io/flip-genealogy/">flip-genealogy</a></li><li><a href="https://kickstand.fyi/">kickstand</a></li></ul></div>
+   <div><h2>Work &amp; knowledge</h2><ul><li><a href="https://lavallee.github.io/daymark/">daymark</a></li><li><a href="https://lavallee.github.io/eno/">eno</a></li></ul></div>
+   <div><h2>Agent skills</h2><ul><li><a href="https://lavallee.github.io/spindle/">spindle</a></li><li><a href="https://lavallee.github.io/yoinker/">yoinker</a></li></ul></div>
+   <div><h2>Infrastructure</h2><ul><li><a href="https://lavallee.github.io/somm/">somm</a></li><li><a href="https://lavallee.github.io/gipper/">gipper</a></li><li><a href="https://lavallee.github.io/milton/">milton</a></li><li><a href="https://lavallee.github.io/chip/">chip</a></li></ul></div>
+  </nav>
+  <div class="lf-foot-meta"><span>des is made by <a href="https://lavallee.github.io/">Marc Lavallee</a> at <a href="https://lyra-forge.com/">Lyra Forge</a>.</span><a href="https://github.com/lyra-forge/marketplace">Plugins for Claude Code and Codex</a></div>
+ </div>
+</footer>
+<!-- /lf:footer -->
 </body>
 </html>

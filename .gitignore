@@ -2,6 +2,7 @@
 .somm
 *.zip
 *.png
+!website/site/lf/card.png
 website/site/assets/
 website/site/data/
 website/site/themes/

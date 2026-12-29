@@ -91,3 +91,12 @@ harness that produced it.
 - Offline and firewall proof: zero CDN/runtime dependencies; Artoo build,
   status, and doctor clean; Pages uploads only `website/site` after the local
   build copies public DES assets into it.
+
+## Shared frame (2026-12-29)
+
+The site uses the Lyra Forge open-source shell (`site/lf/`, written by kit's
+`scripts/estate_sync.py`; never edit between the `lf:` markers). Its palette and
+type are shared with the sibling tools. Two places keep looks of their own,
+because they are the argument: the mode stage in the homepage hero, and the
+specimens. After a version bump, rerun the sync; `npm test` fails if the header
+version is stale.
